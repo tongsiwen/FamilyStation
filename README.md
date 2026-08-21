@@ -109,9 +109,10 @@ FamilyStation/
 - `GET /api/menus/today` - 获取今日菜单
 - `POST /api/menus` - 创建菜单（管理员）
 
-### AI（预留）
-- `POST /api/ai/recommend` - AI 菜谱推荐
-- `POST /api/ai/menu` - AI 生成周菜单
+### AI
+- `POST /api/ai/recommend` - AI 缺失菜品提醒
+- `POST /api/ai/recommend` - AI 菜谱推荐-预留
+- `POST /api/ai/menu` - AI 生成周菜单-预留
 
 完整 API 文档请查看 [API_DOCUMENTATION.md](./API_DOCUMENTATION.md)
 
