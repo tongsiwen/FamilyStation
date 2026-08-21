@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "FamilyStation.Api (Launch)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build: FamilyStation.Api",
+      "program": "${workspaceFolder}/FamilyStation.Api/bin/Debug/net8.0/FamilyStation.Api.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/FamilyStation.Api",
+      "stopAtEntry": false,
+      "console": "integratedTerminal",
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "files": {
+    "exclude": {
+      "**/node_modules/**": true,
+      "**/bin/**": true,
+      "**/obj/**": true,
+      "**/*.db": true
+    }
+  },
+  "search": {
+    "exclude": {
+      "**/node_modules/**": true,
+      "**/bin/**": true,
+      "**/obj/**": true,
+      "**/*.db": true
+    }
+  },
+  "extensions": {
+    "recommend": [
+      "ms-dotnettools.csharp",
+      "ms-dotnettools.csdevkit",
+      "Vue.volar",
+      "esbenp.prettier-vscode",
+      "dbaeumer.vscode-eslint"
+    ]
+  }
+}

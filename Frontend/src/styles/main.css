@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f5f7fa;
+  color: #333;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* Fade transition */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Card hover effect */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Gradient backgrounds */
+.gradient-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.gradient-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+}
+
+.gradient-warning {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.gradient-info {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mt-1 { margin-top: 8px; }
+.mt-2 { margin-top: 16px; }
+.mt-3 { margin-top: 24px; }
+.mb-1 { margin-bottom: 8px; }
+.mb-2 { margin-bottom: 16px; }
+.mb-3 { margin-bottom: 24px; }
+
+.p-1 { padding: 8px; }
+.p-2 { padding: 16px; }
+.p-3 { padding: 24px; }
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gap-1 { gap: 8px; }
+.gap-2 { gap: 16px; }
+.gap-3 { gap: 24px; }
+
+/* Loading skeleton */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hide-mobile {
+    display: none;
+  }
+
+  /* 各页面标题统一缩小 */
+  .container-header h1 {
+    font-size: 1.5rem !important;
+  }
+
+  .container-header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* 弹窗自适应：覆盖组件上的固定像素宽度 */
+  .el-dialog {
+    --el-dialog-width: auto;
+    width: 92% !important;
+    margin: 8vh auto 0;
+  }
+
+  .el-dialog__body {
+    padding: 16px;
+  }
+
+  .el-message-box {
+    width: 88% !important;
+  }
+
+  /* 弹窗内并排的表单项改为纵向堆叠（如菜谱的时间/难度/份量） */
+  .el-dialog .el-col-8 {
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+
+  /* 表单标签收窄，给输入区留更多空间 */
+  .el-dialog .el-form-item__label {
+    width: 80px !important;
+  }
+
+  .el-dialog .el-form-item__content {
+    margin-left: 80px !important;
+  }
+
+  /* 表格移动端紧凑化：减小卡片与单元格内边距，腾出列空间 */
+  .el-card__body {
+    padding: 10px;
+  }
+
+  .el-table th.el-table__cell,
+  .el-table td.el-table__cell {
+    padding: 6px 0;
+  }
+
+  .el-table .cell {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
+  /* 表格主列下方的辅助信息（如特殊要求、驳回原因） */
+  .table-sub-info {
+    font-size: 12px;
+    color: #909399;
+    line-height: 1.4;
+    margin-top: 2px;
+    word-break: break-all;
+  }
+
+  .table-sub-info.danger {
+    color: #f56c6c;
+  }
+}

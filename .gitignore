@@ -1,0 +1,39 @@
+node_modules/
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+.vs/
+.idea/
+*.cache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+dist/
+build/
+
+# 部署产物（自包含发布包，含二进制与数据库）
+deploy/
+publish/
+
+# 本地私有配置（含 API 密钥，勿提交）
+appsettings.Local.json
+
+# 备份/临时文件
+*.bak
+*.tmp
+*.ps1
+tsc-trace.txt
+
+# 运行时上传的图片（用户数据，不进仓库）
+Backend/FamilyStation.Api/wwwroot/uploads/
+
+# 本地 IDE/工具配置
+.claude/
